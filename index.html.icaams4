@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference 2026 | Call for Papers</title>
+
+    <style>
+        :root {
+            --primary: #0B2545;   /* Navy */
+            --accent: #C8102E;    /* Red */
+            --light: #F5F7FA;     /* Light background */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+
+        .hero img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 0px; /* adds white space above red line */
+        }
+
+        .hero {
+            border-bottom: 4px solid var(--accent);
+            padding-bottom: 12px; /* controls spacing */
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: var(--primary);
+            padding: 12px;
+            position: sticky;
+            top: 0;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .deadline {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .committee-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .submission-box {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent);
+        }
+
+        .btn-download {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .btn-download:hover {
+            background: #a50d25;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .ack {
+            font-style: italic;
+            background: #fff4f6;
+            padding: 15px;
+            border-left: 5px solid var(--accent);
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            nav a { display: inline-block; margin: 5px; }
+        }
+
+        .committee-list p {
+            margin: 6px 0;
+            padding-left: 10px;
+            border-left: 3px solid var(--accent);
+        }
+        .cfp-description {
+            background: var(--light);
+            padding: 20px;
+            border-left: 4px solid var(--accent);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .cfp-description ul {
+            margin-bottom: 15px;
+        }
+
+        .cfp-description p {
+            margin-bottom: 10px;
+        }
+
+        .coming-soon {
+            color: var(--accent);
+            font-size: 0.9em;
+            font-weight: normal;
+            margin-left: 8px;
+        }
+
+        .chapters {
+            text-align: center;
+            margin: 20px 0 10px 0;
+        }
+
+        .chapters img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+        }
+        .chapters-title {
+            text-align: center;
+            font-weight: bold;
+            color: var(--primary);
+            margin: 20px 0 10px 0;
+            font-size: 1.1em;
+        }
+
+        .venue {
+            text-align: center;
+            color: var(--primary);
+            font-size: em;
+            margin: 15px 0 8px 0;
+            line-height: 1.5;
+        }
+        
+        .registration-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.98em;
+        }
+
+        .registration-table th,
+        .registration-table td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .registration-table th {
+            background: var(--primary);
+            color: white;
+        }
+
+        .registration-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .registration-note {
+            font-style: italic;
+            background: #fafafa;
+        }
+
+        .membership-link {
+            margin-top: 20px;
+        }
+
+        .membership-link a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .membership-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .program-banner {
+            background: rgba(245, 245, 245, 0.72);
+
+            display: inline-block;
+            padding: 8px 14px;
+            margin: 18px auto 25px auto;
+
+            border-radius: 6px;
+            border: 1px solid rgba(200, 16, 46, 0.18);
+
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+
+            text-align: center;
+        }
+
+        .program-banner-container {
+            text-align: center;
+        }
+
+        .program-banner a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.92em;
+            font-weight: 600;
+            letter-spacing: 0.1px;
+        }
+
+        .payment-details {
+            margin-top: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fafafa;
+            padding: 12px 16px;
+        }
+
+        .payment-details summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 1.05em;
+        }
+
+        .payment-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .payment-table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+        }
+
+        .payment-table td:first-child {
+            width: 220px;
+            color: var(--primary);
+        }
+
+        .payment-note {
+            margin-top: 15px;
+            font-style: italic;
+            color: #555;
+        }
+
+
+        .payment-instructions {
+        background: #fff8f8;
+        border-left: 4px solid var(--accent);
+        padding: 12px 16px;
+        margin: 12px 0 18px 0;
+        border-radius: 6px;
+        font-size: 0.95em;
+        line-height: 1.6;
+        }
+
+        .payment-instructions p {
+            margin: 0 0 10px 0;
+        }
+
+        .payment-instructions p:last-child {
+            margin-bottom: 0;
+        }
+
+        .payment-instructions a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .payment-instructions a:hover {
+            text-decoration: underline;
+        }
+ 
+        .vfs-heading {
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-size: 1em;
+            color: var(--primary);
+        }
+        .info-panel {
+            width: fit-content;
+            max-width: 90%;
+            margin: 18px auto 10px auto;
+            padding: 18px 35px;
+
+            background: rgba(235, 235, 235, 0.45);
+            border: 1px solid rgba(0, 0, 0, 0.12);
+            border-radius: 12px;
+
+            text-align: center;
+        }
+        .info-item {
+            margin-bottom: 14px;
+        }
+
+        .info-label {
+            display: inline;
+            font-weight: bold;
+            text-decoration: underline;
+            color: var(--primary);
+        }
+
+        .info-text {
+            display: inline;
+        }
+
+        .info-text a {
+            color: #0000ee;
+            text-decoration: underline;
+        }
+
+        .hotel-separator {
+            margin: 0 7px;
+        }
+        .sponsor-event {
+            text-align: center;
+            margin: 25px 0 30px;
+            padding: 0;
+        }
+
+        .sponsor-event-title {
+            font-weight: bold;
+            font-size: 17px;
+            color: var(--primary);
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .sponsor-event img {
+            display: block;
+            margin: 0 auto;
+            height: 65px;
+            width: auto;
+        }
+        .vfs-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .vfs-heading {
+            text-align: center;
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .chapters {
+            text-align: center;
+        }
+
+        .chapters img {
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero">
+    <img src="./assets/header.png" alt="ICAAMS 2026 Dubai Conference Banner">
+</header>
+<div class="info-panel">
+
+    <div class="info-item">
+        <div class="info-label">Venue:</div>
+        <div class="info-text">
+            Auditorium, School of Engineering, American University in Dubai,<br>
+            Sheikh Zayed Road, Interchange 5, Exit 32, Dubai Media City.
+        </div>
+    </div>
+
+    <div class="info-item">
+        <div class="info-label">Recommended Hotels:</div>
+        <div class="info-text">
+            <a href="https://mediaonehotel.com" target="_blank">Media One Hotel</a>
+            <span class="hotel-separator">•</span>
+            <a href="https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/dubai/arjaanbyrotanadubaimediacity" target="_blank">Arjaan Rotana Hotel</a>
+        </div>
+    </div>
+
+</div>
+<div class="sponsor-event">
+    <div class="sponsor-event-title">
+        Sponsor Awards and Dinner Evening
+    </div>
+    <img src="./assets/ge_aerospace.png" alt="GE Aerospace">
+</div>
+
+<div class="vfs-section">
+    <h3 class="vfs-heading">
+        Jointly Organised by VFS Chapters/Representatives
+    </h3>
+
+    <div class="chapters">
+        <img src="./assets/chapters.png" alt="VFS Chapters">
+    </div>
+</div>
+<nav>
+    <a href="#icaams">ICAAMS</a>
+    <!-- <a href="#cfp">CFP</a> -->
+    <a href="#dates">Dates</a>
+    <a href="#committee">Committee</a>
+    <a href="#guidelines">Guidelines</a>
+    <a href="#submit">How to Submit</a>
+    <a href="#registration">Registration</a>
+    <!-- <a href="./assets/tentative_program_2026_05_18.pdf" target="_blank">Tentative Program</a> -->
+</nav>
+
+<div class="program-banner-container">
+    <div class="program-banner">
+        <a href="./assets/program_2026_11_23.pdf" target="_blank">
+            View Program Schedule Here (Based on Accepted Papers)
+        </a>
+    </div>
+</div>
+
+<section id="icaams">
+    <h2>About ICAAMS</h2>
+    <div class="icaams-description">
+    <p><strong>International Conference on Advanced Air Mobility Systems</strong></p>
+
+    <p>
+        The ‘International Conference on Advanced Air Mobility Systems (ICAAMS)’ 
+        series is a yearly ‘Joint VFS Chapters Event’. It now encompasses mainly the new and
+        emerging Chapters in West, Central & Southeast Asia, and the Oceania. ICAAMS
+        Series publishes ‘Proceedings’ compiling ‘Referred Papers’ & ‘Interactive Workshop
+        Outcomes’.
+    </p>
+
+    <p>
+        ICAAMS focuses on the new emerging Aerospace Platforms referred as ‘Advanced
+        Air Mobility (AAM) Platforms’, covering ‘Urban Air Mobility’ and ‘Regional Air Mobility’.
+        The Scope of the Conference is across Aerospace and Aviation on contemporary
+        topic areas applicable to AAM as follows, with no deviations.
+    </p>
+
+    <p><strong>Aerospace</strong></p>
+    <ul>
+        <li>Aerodynamics: Transitional flight</li>
+        <li>Structures and Materials: Light-weight</li>
+        <li>Propulsion: Alternate to Fuel including Hybrid</li>
+        <li>Systems: Onboard and Offboard</li>
+        <li>Design: Multi-rotor or Compound</li>
+    </ul>
+
+    <p><strong>Aviation</strong></p>
+    <ul>
+        <li>Operations: Flight and Ground</li>
+        <li>Airworthiness & Regulations: Operational and Technical</li>
+        <li>Airspace Management: Urban and Semi-Urban</li>
+        <li>Air Transport: Planning and Economics</li>
+        <li>Product Support: MROs and Supply Chain</li>
+    </ul>
+</div>
+</section>
+<!-- 
+<section id="cfp">
+    <h2>Call for Papers (CFP)</h2>
+    <p>We invite researchers and practitioners to submit original work. You can view the full call for abstracts below or download the PDF version for your records.</p>
+    
+    <a href="./assets/call_for_abstracts.pdf" download class="btn-download">
+        📄 Download Call for Abstracts (PDF)
+    </a>
+</section> -->
+
+<section id="dates">
+    <h2>Dates & Deadlines</h2>
+    <ul>
+        <li><strong>Abstract Submission Deadline:</strong> <span class="deadline">30 June 2026</span></li>
+        <li><strong>Full Paper Submission:</strong> <span class="deadline">Extended to 15 September 2026</span></li>
+        <li><strong>Reviewed Paper Submission:</strong> 31 October 2026</li>
+        <li><strong>Paper Presentations:</strong> 24-25 November 2026</li>
+        <li><strong>Workshop:</strong> 26 November 2026</li>
+    </ul>
+</section>
+
+<section id="committee">
+    <h2>ICAAMS-4 – VFS Interchapter Organising Committee</h2>
+
+    <p>
+        VFS UAE Chapter will host the Conference at Dubai in the American University Dubai Campus,
+        duly supported by VFS Chapters in West, Central & Southeast Asia, and the Oceania.
+    </p>
+
+    <div class="committee-list">
+        <p><strong>Convenor:</strong> Australia – Arvind Sinha</p>
+        <p><strong>Chair:</strong> India - Vijaya Kumar Mudubagilu</p>
+        <p><strong>Vice Chair:</strong> UAE – David Holmes</p>
+        <p><strong>Deputy Chair:</strong> Thailand - Auraluck Pichitkul</p>
+        <p><strong>Program Chair:</strong> India – Bharath Govindarajan</p>
+        <p><strong>Keynotes Chair:</strong> UAE – Wael Baazi</p>
+        <p><strong>Technical Chair:</strong> UAE – Cary Atkins</p>
+        <p><strong>Sessions Chair:</strong> Singapore – George Brian</p>
+        <p><strong>Presentation Chair:</strong> Australia – Aditya Paranjape, Vicky Chang & Nicolas Valiente</p>
+        <p><strong>Workshop Chair:</strong> UAE – David Holmes</p>
+        <p><strong>Webpage Chair:</strong> Thailand – Issareephat Kanishthanonda</p>
+        <p><strong>Advisory Chairs:</strong> USA - Mike Hirschberg; Canada - Somen Choudhury</p>
+        <p><strong>Secretary:</strong> India - Ananth Srinivas</p>
+        <p><strong>Vice Chair ICAAMS-5:</strong> Australia – KC Wong and Aditya Paranjape</p>
+    </div>
+</section>
+
+<section id="guidelines">
+    <h2>Paper Submission Guidelines</h2>
+    <p>Submissions must be original and follow the formatting rules given in the <a href="./assets/paper_format_template.pdf" target="_blank">paper template</a> document</p>
+    
+</section>
+
+<section id="submit">
+    <h2>Where & How to Submit </h2>
+    <div class="submission-box">
+        <p>All submissions must be handled via <strong>Microsoft CMT</strong>:</p>
+        <p><strong>Step 1:</strong> Go to the 
+            <a href="https://cmt3.research.microsoft.com/ICAAMS2026" target="_blank" rel="noopener noreferrer">
+                <strong>CMT Submission Portal</strong>
+            </a>.
+        </p>
+        <p><strong>Step 2:</strong> Search for "International Conference on Advanced Air Mobility Systems 2026".</p>
+        <p><strong>Step 3:</strong> Upload your PDF and fill in the required metadata.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Microsoft CMT Acknowledgment</h2>
+    <div class="ack">
+        <p><strong>Acknowledgment:</strong> The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
+    </div>
+</section>
+
+<section id="registration">
+    <h2>Registration</h2>
+
+    <table class="registration-table">
+        <thead>
+            <tr>
+                <th>Rates</th>
+                <th>VFS Member</th>
+                <th>Non-Member</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Regular Attendee</td>
+                <td>$450</td>
+                <td>$550</td>
+            </tr>
+
+            <tr>
+                <td>Speaker, Government, or Military</td>
+                <td>$400</td>
+                <td>$500</td>
+            </tr>
+
+            <tr>
+                <td>Fully retired or full-time student</td>
+                <td>$275</td>
+                <td><strong><em>Must enrol in VFS membership</em></strong></td>
+            </tr>
+
+            <tr>
+                <td colspan="3" class="registration-note">
+                    Registration includes coffee breaks, lunches, social and conference proceedings
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+<section id="payment">
+    <h3>Bank Transfer Details</h3>
+        
+    <div class="payment-instructions">
+        <p>
+            <strong>1.</strong> When transferring the <strong>Registration Fees</strong>, please mention your
+            <strong>Name</strong> and <strong>VFS Membership Number</strong> (if you are a VFS Member).
+        </p>
+
+        <p>
+            <strong>2.</strong> Please email the <strong>Transfer Receipt</strong> to
+            <strong>Nicolas</strong> (<a href="mailto:nicolashsaenz@gmail.com">nicolashsaenz@gmail.com</a>),
+            Secretary – Events, VFS Australia Chapter.
+        </p>
+    </div>
+
+
+    <details class="payment-details">
+        <summary>Click to view bank account details</summary>
+
+        <table class="payment-table">
+            <tr>
+                <td><strong>Bank Name</strong></td>
+                <td>National Australia Bank Limited</td>
+            </tr>
+
+            <tr>
+                <td><strong>Bank Address</strong></td>
+                <td>383 King Street, Melbourne, Australia 3000</td>
+            </tr>
+
+            <tr>
+                <td><strong>Account Name</strong></td>
+                <td>The AHS Australian Chapter</td>
+            </tr>
+
+            <tr>
+                <td><strong>Account Address</strong></td>
+                <td>61 Glenburnie Road, Vermont, Australia 3133</td>
+            </tr>
+
+            <tr>
+                <td><strong>BSB</strong></td>
+                <td>083251</td>
+            </tr>
+
+            <tr>
+                <td><strong>Account Number</strong></td>
+                <td>561623507</td>
+            </tr>
+
+            <tr>
+                <td><strong>SWIFT Code</strong></td>
+                <td>NATAAU3303M</td>
+            </tr>
+
+            <tr>
+                <td><strong>IRC</strong></td>
+                <td>083251</td>
+            </tr>
+        </table>
+
+        <p class="payment-note">
+            <strong>Note:</strong> The IRC number is identical to the BSB and is
+            used for international telegraphic transfers.
+        </p>
+    </details>
+</section>
+
+
+    <p class="membership-link">
+        Weblink to Register for VFS Membership:
+        <a href="https://vfs.users.membersuite.com/auth/portal-login?isSignUp=true/" target="_blank" rel="noopener noreferrer">
+            Member Portal
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Conference Organizers. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
